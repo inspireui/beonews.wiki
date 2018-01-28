@@ -1,0 +1,22 @@
+# Summary
+
+* [Introduction](README.md)
+* [Get Started](get-started.md)
+* [Expo version](version-24.md)
+  * [Wordpress website config](version-24/getting-started.md)
+  * [App config ](version-24/app-config.md)
+* [Pro version](version-23.md)
+  * [1. Get started](test2.md)
+    * [step 1: Installing dependencies](step-1.md)
+    * [step 2: BeoNews setup](beonews-setup.md)
+    * [step 3: Installing Wordpress](step-2-installing-wordpress.md)
+    * [step 4: Facebook config](step-3-facebook-config.md)
+    * [step 5: Firebase config](step-4-firebase-config.md)
+    * [step 6: AdMob config](step-5-admob-config.md)
+    * [step 7: Multi languages](step-7-multi-languages.md)
+    * [step 8: Push notification](step-9-push-notification.md)
+  * [2. Requirement](project-requirements.md)
+  * [3. Project structure](project-structure.md)
+  * [4. Reference resource](reference-resource.md)
+  * [5. Troubleshooting](troubleshooting.md)
+
