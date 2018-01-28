@@ -1,6 +1,6 @@
 #### 1. Platform specific
 
-Following this guide for more information about the folder structure to customize the component for each platform: [http:\/\/facebook.github.io\/react-native\/docs\/platform-specific-code.html\#content](http://Following%20this%20guid%20for%20more%20info%20about%20the%20folder%20structure:%20http://facebook.github.io/react-native/docs/platform-specific-code.html#content)
+Following this guide for more information about the folder structure to customize the component for each platform: [http:\/\/facebook.github.io\/react-native\/docs\/platform-specific-code.html\#content](http://Following this guid for more info about the folder structure: http://facebook.github.io/react-native/docs/platform-specific-code.html#content)
 
 #### 2. Basic syntax
 
