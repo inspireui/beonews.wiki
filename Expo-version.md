@@ -26,7 +26,7 @@ You don’t need to manually install the Expo client on your emulator/simulator,
 
 * \[ \] Open the XDE and open the project folder.
 
-![](https://minhcasi.gitbooks.io/beonboard/content/assets/Screen Shot 2017-04-12 at 1.23.59 PM.png)
+![](https://minhcasi.gitbooks.io/beonboard/content/assets/Screen Shot%202017-04-12%20at%201.23.59%20PM.png)
 Then you can run the project on simulator by click to Device, open on iOS Simulator or Open on Android.
 
 * Or you can also run the project from exp command line:
