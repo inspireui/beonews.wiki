@@ -4,7 +4,11 @@ The project is base on Expo so you can refer to the document here to know to set
 
 XDE stands for Expo Development Environment. It is a standalone desktop app that includes all dependencies you’ll need to get started.
 
-Download the latest version of XDE for[macOS](https://xde-updates.exponentjs.com/download/mac),[Windows \(64-bit\)](https://xde-updates.exponentjs.com/download/win32), or[Linux](https://xde-updates.exponentjs.com/download/linux-x86_64).
+Download the latest version of XDE 
+
+- [macOS](https://xde-updates.exponentjs.com/download/mac),
+- [Windows \(64-bit\)](https://xde-updates.exponentjs.com/download/win32), 
+- [Linux](https://xde-updates.exponentjs.com/download/linux-x86_64)
 
 On Linux, open withchmod a+x xde\*.AppImageand./xde\*.AppImage.
 
@@ -20,7 +24,10 @@ You don’t need to manually install the Expo client on your emulator/simulator,
 
 * \[ \] You need to install the Yarn to install the package fist:[http://yarnpkg.com](http://yarnpkg.com/). After install, from the root folder of the project run:**yarn install**
 
-* \[ \] Open the XDE and open the project folder.![](https://minhcasi.gitbooks.io/beonboard/content/assets/Screen Shot 2017-04-12 at 1.23.59 PM.png)Then you can run the project on simulator by click to Device, open on iOS Simulator or Open on Android.
+* \[ \] Open the XDE and open the project folder.
+
+![](https://minhcasi.gitbooks.io/beonboard/content/assets/Screen Shot 2017-04-12 at 1.23.59 PM.png)
+Then you can run the project on simulator by click to Device, open on iOS Simulator or Open on Android.
 
 * Or you can also run the project from exp command line:
 
